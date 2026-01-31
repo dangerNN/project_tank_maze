@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Tank Maze</h2>
+
+    <div id="menu" class="menu hidden">
+        <h3>Выбор режима</h3>
+        <button data-mode="bot">1 игрок vs Бот</button>
+        <button data-mode="pvp">2 игрока</button>
+    </div>
+
+    <p>
+        Победы P1: <span id="p1">0</span>
+        Победы P2: <span id="p2">0</span>
+    </p>
+
+    <canvas id="game" width="800" height="600"></canvas>
+    
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
